@@ -3,6 +3,15 @@
   <channel>
     <title>Lyrane Terminal</title>
     <item>
+      <title>Version 1.2 (Build 110)</title>
+      <pubDate>Mon, 30 Nov 2026 04:13:58 GMT</pubDate>
+      <sparkle:version>110</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Duo vollautomatisch (Wunsch 30.11.2026): Voreinstellung „Volle Freigabe – alles entscheiden“. lyrane duo startet damit ohne Fenster; Claude startet ohne die Warnung „Bypass Permissions“ (--settings &#x27;{&quot;skipDangerousModePermissionPrompt&quot;:true}&#x27;, empirisch geprüft: weder Warnung noch Ordner-Abfrage), Codex bekommt den Ordner vorab als vertraut in ~/.codex/config.toml (wie nach „Ja“ in Codex&#x27; Abfrage; „untrusted“ bleibt unangetastet) – fragt Codex trotzdem, bestätigt das Duo selbst. „Von Codex/Claude prüfen lassen“ nutzt jetzt auch die volle Freigabe statt sie auf „Ohne Rückfrage“ zu senken</li><li>Ein Duo-Tab für mehrere Runden: Ein neues lyrane duo im selben Projekt läuft im fertigen Duo-Tab weiter (gleiche Agenten, Protokoll-Bereich zeigt das neue Protokoll) statt einen weiteren „Duo: …“-Tab zu öffnen. Tests testCodexTrustEntry, testDuoPermissionCommands</li></ul>]]></description>
+      <enclosure url="https://github.com/Nasielpate/lyrane-terminal-releases/releases/download/v1.2-110/LyraneTerminal-1.2-110.zip" sparkle:edSignature="nAramiS63ZdWpQ93PFsQmkc1n1HklH1ODRpkdu0+QxcxHPLVnmpugJi0ooO07MSKe/UPXBn//2TWgc65qe1BBQ==" length="6767909" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.2 (Build 108)</title>
       <pubDate>Sat, 28 Nov 2026 11:28:08 GMT</pubDate>
       <sparkle:version>108</sparkle:version>
