@@ -3,6 +3,15 @@
   <channel>
     <title>Lyrane Terminal</title>
     <item>
+      <title>Version 1.2 (Build 112)</title>
+      <pubDate>Mon, 30 Nov 2026 15:12:31 GMT</pubDate>
+      <sparkle:version>112</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Duo: Claudes Vertrauensfrage wird beantwortet (Rückmeldung 30.11.2026, Duo „Lyrane Calendar“): Claude fragt in jedem noch unbekannten Git-Projekt „Quick safety check … ❯ No, exit / Yes, I trust this folder“ – auch mit voller Freigabe (mein Test in Build 110 lief in einem Ordner ohne Git und zeigte die Frage deshalb nicht). Das Duo erkennt die Frage jetzt bei Claude und Codex in jedem Projekt, wählt „Ja“ (bei Claude ↓, da „No, exit“ vorausgewählt), prüft die Auswahl und bestätigt erst dann. Am echten Claude geprüft: Frage → ↓ → „❯ Yes, I trust this folder“ → ↩ → bereit. Test testCodexTrustEntry erweitert</li></ul>]]></description>
+      <enclosure url="https://github.com/Nasielpate/lyrane-terminal-releases/releases/download/v1.2-112/LyraneTerminal-1.2-112.zip" sparkle:edSignature="DQA76CEvl6FNrm14biZ4Io0ejtYzhKwmvLv7ZrM+9DZ+lg4oddth13lLpVF1EEPDHruHvYBkPPkFCFrW17+ECA==" length="6768176" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.2 (Build 110)</title>
       <pubDate>Mon, 30 Nov 2026 04:13:58 GMT</pubDate>
       <sparkle:version>110</sparkle:version>
