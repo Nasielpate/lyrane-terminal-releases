@@ -3,6 +3,15 @@
   <channel>
     <title>Lyrane Terminal</title>
     <item>
+      <title>Version 1.2 (Build 118)</title>
+      <pubDate>Fri, 04 Dec 2026 18:10:29 GMT</pubDate>
+      <sparkle:version>118</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Codex gleichberechtigt (Wunsch 04.12.2026): Codex ist überall blau (vorher grün; Gemini jetzt türkis), Claude bleibt orange. Agenten-Symbol (Claude bzw. ChatGPT) zusätzlich in der Tab-Pille, in der Projektliste (statt des Punkts) und in der Statusleiste (statt des Zahnrads). Codex-Limits (5 Std. + Woche aus den Codex-Sitzungsdateien) als eigener blauer Block in der Seitenleiste und kompakt in der Statusleiste neben den Claude-Limits; Balken in Agentenfarbe, ab 90 % rot. ⌥⇧-Klick auf ein Projekt öffnet einen Tab mit Codex, Rechtsklick „Neuer Tab mit Codex“. Profil „Codex“ blau. Test testParseCodexRateLimits, Selbsttest-Prüfung</li></ul>]]></description>
+      <enclosure url="https://github.com/Nasielpate/lyrane-terminal-releases/releases/download/v1.2-118/LyraneTerminal-1.2-118.zip" sparkle:edSignature="dmuhYwNf6w3dXIP7PVknQ6jlCBDlaSnKw2IR1hw5Oagse3AbUPexLve81Y4+JosSaF1957/nANEDT0a8OsMtDQ==" length="6830782" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.2 (Build 116)</title>
       <pubDate>Fri, 04 Dec 2026 17:29:15 GMT</pubDate>
       <sparkle:version>116</sparkle:version>
