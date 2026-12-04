@@ -3,6 +3,15 @@
   <channel>
     <title>Lyrane Terminal</title>
     <item>
+      <title>Version 1.2 (Build 116)</title>
+      <pubDate>Fri, 04 Dec 2026 17:29:15 GMT</pubDate>
+      <sparkle:version>116</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Claude-Verbrauch in Prozent (Wunsch 04.12.2026): Seitenleiste → Verbrauch zeigt wie Claudes eigene Anzeige „Aktuelle Sitzung (5 Std.)“ und „Diese Woche“ mit Balken, Zurücksetz-Zeit und „Auf Kurs“; die Statusleiste kompakt „5 Std. 5 % · Woche 53 %“ neben der Claude-Version. Quelle: Claude Codes Statuszeile (rate_limits), Lyrane trägt sich als statusLine ein (ctl statuszeile, ohne Ausgabe, ~12 ms) – keine Anmeldedaten, kein Netz; eine eigene Statuszeile bleibt unangetastet. Privat/Firma getrennt. Schalter unter Einstellungen → Aussehen. Tests ClaudeLimitsTests, Selbsttest-Prüfung</li></ul>]]></description>
+      <enclosure url="https://github.com/Nasielpate/lyrane-terminal-releases/releases/download/v1.2-116/LyraneTerminal-1.2-116.zip" sparkle:edSignature="LSOId3VP1eMYfjoZ5xDbdfUonE3CLA8GFj4/nqfaqDrErGk7shfIhCUd9BOOb4QsJffHp5k79FcBNRv7RorCAA==" length="6817467" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.2 (Build 112)</title>
       <pubDate>Mon, 30 Nov 2026 15:12:31 GMT</pubDate>
       <sparkle:version>112</sparkle:version>
