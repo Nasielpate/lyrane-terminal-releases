@@ -3,6 +3,15 @@
   <channel>
     <title>Lyrane Terminal</title>
     <item>
+      <title>Version 1.2 (Build 122)</title>
+      <pubDate>Mon, 07 Dec 2026 16:19:50 GMT</pubDate>
+      <sparkle:version>122</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Verbesserungen und Fehlerbehebungen</li></ul>]]></description>
+      <enclosure url="https://github.com/Nasielpate/lyrane-terminal-releases/releases/download/v1.2-122/LyraneTerminal-1.2-122.zip" sparkle:edSignature="yn9MscNrwO5tuJoL6Pd46Jw62wbqUKHGryBuu5T9GFj7m6o/hjufQ5Al/RiVKyTihRgNZlxBAsaR6oUms2+LCg==" length="6847208" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.2 (Build 120)</title>
       <pubDate>Sat, 05 Dec 2026 07:15:58 GMT</pubDate>
       <sparkle:version>120</sparkle:version>
