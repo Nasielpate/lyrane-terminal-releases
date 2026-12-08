@@ -3,6 +3,15 @@
   <channel>
     <title>Lyrane Terminal</title>
     <item>
+      <title>Version 1.2 (Build 149)</title>
+      <pubDate>Tue, 08 Dec 2026 14:24:29 GMT</pubDate>
+      <sparkle:version>149</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Geheimnis-Maske ohne Verzögerung: wird im selben Bild wie der Text aktualisiert; Zwischenspeicher je Bereich und beim Schließen/Abschalten geleert (kein Klartext mehr in einem globalen Speicher)</li><li>lyrane send/prompt: Enter nur, solange wirklich der Agent vorn läuft (auch nach Wechsel zu ssh u. ä.); Aufträge mit ! gehen nicht an andere Bereiche</li><li>iCloud-Abgleich: gelöschte Einträge kommen über Konfliktfassungen nicht zurück, keine doppelten IDs, Hauptdatei gewinnt</li><li>Werkzeug-Aufrufe (git, gh, lsof …): Zeitlimit greift auch, wenn Kindprozesse die Ausgabe offen halten; ganze Prozessgruppe wird beendet; höchstens 16 MB Ausgabe</li><li>Sitzungsdienst: Datei-Limit angehoben (Shells behalten das alte), Verbindungs-Limit daraus abgeleitet, abgewiesene Verbindungen nur alle 10 s protokolliert, auch Antwort-Verbindungen werden nach 60 s getrennt, --stop prüft per Sperre eindeutig; Verbinder meldet abgerissene Verbindung sauber statt EPIPE</li><li>LT-02-Hänger untersucht: kein Deadlock – der Kernel verwirft Echo-Zeichen bei voller Ausgabe; Test liest jetzt Programmausgabe (tr) und erkennt echte Hänger (alter Build wird weiterhin erkannt); 64/64 Läufe unter Last grün</li><li>Tests: 214 Logik-Tests grün; Selbsttest bis auf die bekannt wackeligen „Wiederverbinden“ und „Duo Planer → Umsetzer“ grün. Codex-Zweitprüfung der Härtung E steht noch aus</li></ul>]]></description>
+      <enclosure url="https://github.com/Nasielpate/lyrane-terminal-releases/releases/download/v1.2-149/LyraneTerminal-1.2-149.zip" sparkle:edSignature="bTU4caDQe/IQHxLGhsFR4QSuW+70Z/JRgs5U/vwhiGmPTE8uWcpZFfDRBprV9/1eVDSuLi0QQ6wCjQxWl1s7Bg==" length="7117877" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.2 (Build 147)</title>
       <pubDate>Tue, 08 Dec 2026 12:04:06 GMT</pubDate>
       <sparkle:version>147</sparkle:version>
