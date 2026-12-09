@@ -3,6 +3,15 @@
   <channel>
     <title>Lyrane Terminal</title>
     <item>
+      <title>Version 1.2 (Build 164)</title>
+      <pubDate>Wed, 09 Dec 2026 16:22:56 GMT</pubDate>
+      <sparkle:version>164</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Projekte ausblenden: Rechtsklick auf ein Projekt → „Aus der Liste ausblenden“ (nur die Anzeige, der Ordner bleibt); über „…“ → „Ausgeblendete Projekte“ einzeln oder alle wieder zeigen; „Neu einlesen“ auch im Rechtsklick-Menü</li></ul>]]></description>
+      <enclosure url="https://github.com/Nasielpate/lyrane-terminal-releases/releases/download/v1.2-164/LyraneTerminal-1.2-164.zip" sparkle:edSignature="GTRsAVyPE33kdytgwBNx6nI8iGK5MWCqWE99GtpVaTY5v0kDZYem1/1sF50ki9xUf4D4Eclc/KoW1du4p6oxCQ==" length="7393528" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.2 (Build 162)</title>
       <pubDate>Wed, 09 Dec 2026 12:53:34 GMT</pubDate>
       <sparkle:version>162</sparkle:version>
