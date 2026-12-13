@@ -3,6 +3,15 @@
   <channel>
     <title>Lyrane Terminal</title>
     <item>
+      <title>Version 1.2 (Build 189)</title>
+      <pubDate>Sun, 13 Dec 2026 11:59:16 GMT</pubDate>
+      <sparkle:version>189</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Weniger Last beim Arbeiten: Die Passwort-Maske liest je Bild nur noch die geänderten Zeilen statt des ganzen</li><li>Verbrauchsanzeige schneller: Lesestellen in den Claude-Protokollen werden auf der Platte gemerkt</li><li>Absturz behoben: Nach dem Verkleinern eines Fensters konnte die Passwort-Maske das Programm beenden.</li></ul>]]></description>
+      <enclosure url="https://github.com/Nasielpate/lyrane-terminal-releases/releases/download/v1.2-189/LyraneTerminal-1.2-189.zip" sparkle:edSignature="9p46m79ikU6Y5vK2KQDXx7MJIg1heuJWbO1VX34+rw0+mDTntG0XUNZpshFvpocFbRP6lrFMRkFx+MAlHw6lDw==" length="7710401" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.2 (Build 182)</title>
       <pubDate>Sun, 13 Dec 2026 08:59:37 GMT</pubDate>
       <sparkle:version>182</sparkle:version>
