@@ -3,6 +3,15 @@
   <channel>
     <title>Lyrane Terminal</title>
     <item>
+      <title>Version 1.2 (Build 199)</title>
+      <pubDate>Tue, 15 Dec 2026 12:02:21 GMT</pubDate>
+      <sparkle:version>199</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Schutz nach Updates vollständig: Der Sitzungsdienst der vorigen Version hält nach einem Update deine Tabs weiter – er</li><li>Steuerung bleibt erreichbar: Viele Verbindungen aus einer Sandbox können die Steuerung von Lyrane Terminal nicht mehr belegen</li><li>Klarere Meldungen im Protokoll, wenn eine Verbindung abgewiesen wird</li></ul>]]></description>
+      <enclosure url="https://github.com/Nasielpate/lyrane-terminal-releases/releases/download/v1.2-199/LyraneTerminal-1.2-199.zip" sparkle:edSignature="pFP1mO1R5ZWnK21RwPzjrvIwjRk8tUj812k0xd71+veGrKyX+96GCWICAgfuQEm4LUxNieJGPNUL7JVnf1sVAw==" length="7748977" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.2 (Build 196)</title>
       <pubDate>Mon, 14 Dec 2026 21:23:40 GMT</pubDate>
       <sparkle:version>196</sparkle:version>
