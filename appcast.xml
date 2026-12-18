@@ -3,6 +3,15 @@
   <channel>
     <title>Lyrane Terminal</title>
     <item>
+      <title>Version 1.2 (Build 211)</title>
+      <pubDate>Fri, 18 Dec 2026 23:01:38 GMT</pubDate>
+      <sparkle:version>211</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Lyrane Terminal auf Englisch: Einstellungen → Allgemein → Sprache → English (Standard bleibt Deutsch, wirkt nach Neustart – „Neu starten · Restart“). Englisch werden Menüs, Fenster, Seitenleiste, Mitteilungen, der Befehl lyrane (Hilfe und Meldungen), die Anweisungen für Claude und Codex, Duo-Aufträge und -Protokoll; die Agenten antworten dann auf Englisch. Befehlsnamen und Optionen von lyrane bleiben gleich, damit Skripte weiterlaufen</li><li>Englische Anleitung: Lyrane-Terminal-Manual.html neben der deutschen Anleitung</li><li>Datum und Zahlen in der Oberfläche folgen der gewählten Sprache; die Werks-Regeln gegen gefährliche Befehle gibt es auf Englisch</li></ul>]]></description>
+      <enclosure url="https://github.com/Nasielpate/lyrane-terminal-releases/releases/download/v1.2-211/LyraneTerminal-1.2-211.zip" sparkle:edSignature="uzEIhebVfi2UWOljrJjd6OHdROH1N6trGd88e4GGaGCuYwbnxVa/33ywxVlzvOiqGtJbgCbsRmAzLKZvv1o2AA==" length="7869924" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.2 (Build 206)</title>
       <pubDate>Fri, 18 Dec 2026 12:27:05 GMT</pubDate>
       <sparkle:version>206</sparkle:version>
