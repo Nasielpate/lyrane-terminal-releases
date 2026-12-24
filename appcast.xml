@@ -3,15 +3,6 @@
   <channel>
     <title>Lyrane Terminal</title>
     <item>
-      <title>Version 1.2 (Build 213)</title>
-      <pubDate>Thu, 24 Dec 2026 19:48:43 GMT</pubDate>
-      <sparkle:version>213</sparkle:version>
-      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Unlesbar ist nicht mehr leer: Beschädigte Dateien im Datenordner (Lesezeichen, Profile, Schnellbefehle, Regeln, Farbschemata, Aufgaben, Sitzung) werden nicht mehr überschrieben, sondern in den Ordner beschaedigt gelegt; Lyrane meldet das beim Start. Zeitpläne, laufende Sitzungen und die Einträge in iCloud bleiben dabei erhalten</li><li>CLAUDE.md/AGENTS.md in anderer Kodierung oder ohne Leserecht bleiben unverändert (vorher durch den Lyrane-Abschnitt ersetzt)</li><li>Git-Filter (Verschlüsselung, LFS): „Alles committen“ und „Verwerfen“ lehnen betroffene Dateien ab, statt Klartext zu committen oder die Arbeitsdatei zu verlieren</li><li>TODO-Fenster: schreibt nur echte Änderungen; hat inzwischen ein anderer die Datei geändert, kommt dein Text in eine eigene Datei daneben</li><li>Aufgaben laufen nie still im normalen Konto, wenn ihr Profil fehlt</li><li>Geheimnisse: private Schlüssel auf einer Zeile werden geschwärzt; lange Zeilen halten die App nicht mehr an</li><li>Hänger behoben: Text mit tausenden Zusatzzeichen in einer Zelle brauchte Sekunden und Gigabytes (höchstens 32 Teile je Zeichen)</li></ul>]]></description>
-      <enclosure url="https://github.com/Nasielpate/lyrane-terminal-releases/releases/download/v1.2-213/LyraneTerminal-1.2-213.zip" sparkle:edSignature="g7qG+JxC2QmX1owvjZXt15keUHz+PoupvdXfECIXNOz5obowURSGhQ4k2k47koFgiowweWHJBoHNEsIOdiLcAg==" length="7887723" type="application/octet-stream"/>
-    </item>
-    <item>
       <title>Version 1.2 (Build 211)</title>
       <pubDate>Fri, 18 Dec 2026 23:01:38 GMT</pubDate>
       <sparkle:version>211</sparkle:version>
