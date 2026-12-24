@@ -3,6 +3,15 @@
   <channel>
     <title>Lyrane Terminal</title>
     <item>
+      <title>Version 1.2 (Build 218)</title>
+      <pubDate>Thu, 24 Dec 2026 21:08:43 GMT</pubDate>
+      <sparkle:version>218</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Stabiler: Build 213 konnte bei einer ungewöhnlichen Zeile (Token direkt vor dem Ende eines privaten Schlüssels) abstürzen und wurde zurückgezogen. Alle seine Korrekturen sind hier enthalten</li><li>Beschädigte Sitzung: Die Tabs kommen aus einer Zweitfassung zurück; Programme, die ohne Tab weiterlaufen, bekommen wieder einen – auch nach mehreren Neustarts wird nichts beendet</li><li>Beschädigte Aufgabenliste: Zeitpläne bleiben auch nach der ersten Änderung und nach Neustarts erhalten, bis du die gesicherte Fassung im Ordner beschaedigt löschst</li><li>Abgleich über iCloud: Fehlt die Liste auf einem Mac, werden Einträge nie als gelöscht behandelt, auch wenn der gemerkte Stand sich nicht entfernen lässt</li><li>Aufgaben: Fehlt das Profil, zählt nur ein gemerktes Konto für den gewählten Agenten; eine Vorgabe mit gleichem Namen ersetzt es nicht</li><li>Git-Filter aus einer eigenen Attributdatei des Projekts werden erkannt; „Alles committen“ nimmt nur die geprüften Dateien</li><li>Schwärzung: auch bei tausenden Treffern in einer Zeile schnell; Token zwischen zwei Schlüsselblöcken werden verdeckt</li><li>TODO-Fenster: zeigt nach einem Konflikt den richtigen Dateinamen; Konfliktkopien überschreiben nie etwas</li><li>Speichern fehlgeschlagen (Datenträger voll, keine Rechte): Lyrane sagt es, statt Änderungen still zu verlieren</li></ul>]]></description>
+      <enclosure url="https://github.com/Nasielpate/lyrane-terminal-releases/releases/download/v1.2-218/LyraneTerminal-1.2-218.zip" sparkle:edSignature="kD/tr9w4ZLdCU1XuYCnHCCVXbXDIFnZG6UTZ2YX1app6Sv2XemT8ar3n7bZ2qpOyWcUU29t8ULxJYrSVL9LcAQ==" length="7926790" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.2 (Build 211)</title>
       <pubDate>Fri, 18 Dec 2026 23:01:38 GMT</pubDate>
       <sparkle:version>211</sparkle:version>
