@@ -3,6 +3,15 @@
   <channel>
     <title>Lyrane Terminal</title>
     <item>
+      <title>Version 1.2 (Build 220)</title>
+      <pubDate>Fri, 25 Dec 2026 09:54:05 GMT</pubDate>
+      <sparkle:version>220</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Links auf getarnte Programme: Ein Klick auf einen Pfad, der über einen Verweis oder Alias auf ein Programm zeigt, öffnet nur den Finder; ebenso der Ordner in der Statusleiste</li><li>Erneut ausführen nimmt nur noch Befehle, die die Shell selbst gemeldet hat – angezeigter Text kann keinen Befehl unterschieben (Tabs von vor dem Update: neuen Tab öffnen). Befehle mit Leerzeichen am Anfang werden nicht gemeldet</li><li>An Claude/Codex geben: Ein nur vom Bildschirm gelesener Befehl wird als unbestätigt gekennzeichnet</li><li>Geheimnisse verbergen wirkt auch in der Tab-Übersicht und bei Token, die am Zeilenende umgebrochen sind oder über den Bildschirmrand reichen; hinter breiten Zeichen (Emoji, Chinesisch) sitzt die Abdeckung richtig</li><li>Befehle mit Passwort erscheinen im Menü (bei „Geheimnisse verbergen“) und im Auftrag an Claude/Codex nur noch mit dem Programmnamen</li><li>Arbeitsbereiche speichern keine Startbefehle mit erkanntem Passwort oder Schlüssel mehr (nur den Ordner)</li></ul>]]></description>
+      <enclosure url="https://github.com/Nasielpate/lyrane-terminal-releases/releases/download/v1.2-220/LyraneTerminal-1.2-220.zip" sparkle:edSignature="2jSj/r6rWWYl4P4dHnLr1q2FWNrOSFlRWnmRTHLVKCFaiSCfZPvUMWE2xzB+Ls8x4edzcyVysoJmyiyIP9vXBA==" length="7938207" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.2 (Build 218)</title>
       <pubDate>Thu, 24 Dec 2026 21:08:43 GMT</pubDate>
       <sparkle:version>218</sparkle:version>
