@@ -3,6 +3,15 @@
   <channel>
     <title>Lyrane Terminal</title>
     <item>
+      <title>Version 1.2 (Build 236)</title>
+      <pubDate>Wed, 30 Dec 2026 03:32:58 GMT</pubDate>
+      <sparkle:version>236</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Duo bleibt nicht mehr an der Ordner-Frage stehen: Fragt Claude beim Start „Trust this folder?“, bestätigt das Duo das jetzt auch dann von selbst, wenn der Mac stark ausgelastet ist und Claude langsam startet. Geht ein Tastendruck verloren, versucht es das Duo noch einmal</li><li>„Von Claude prüfen lassen“ übernimmt jetzt deine Freigabe-Einstellung und bestätigt die Ordner-Frage ebenfalls selbst</li></ul>]]></description>
+      <enclosure url="https://github.com/Nasielpate/lyrane-terminal-releases/releases/download/v1.2-236/LyraneTerminal-1.2-236.zip" sparkle:edSignature="Qfz5rXo/NTVf6Cauy5D9JywA8Z2V2HPoOiNGJQBfvR7qEuIK8h9BinBvCQ/rOJlP1p1rvH25/zHISns2AROfCQ==" length="8097044" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.2 (Build 233)</title>
       <pubDate>Tue, 29 Dec 2026 14:34:32 GMT</pubDate>
       <sparkle:version>233</sparkle:version>
